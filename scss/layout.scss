@@ -27,8 +27,13 @@ body {
         }
       }
     }
+    .gnb {
+      left: 0;
+    }
   }
   .logo {
+    position: relative;
+    z-index: 2;
     a {
       display: flex;
       align-items: center;
@@ -44,6 +49,7 @@ body {
     width: 60px;
     background-color: #000;
     position: relative;
+    z-index: 2;
     span {
       display: block;
       width: 24px;
@@ -51,6 +57,7 @@ body {
       background-color: #fff;
       position: absolute;
       left: 18px;
+      transition: all 0.25s ease;
       &:nth-child(1) {
         top: 22px;
       }
@@ -65,5 +72,40 @@ body {
   .gnb {
     position: absolute;
     left: 100%;
+    transition: all 0.25s ease;
+    background-color: #fff;
+    padding-top: 80px;
+    width: 100%;
+    .depth01 {
+      padding: 15px;
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      span {
+        transition: all 0.25s ease;
+      }
+      &.active {
+        span {
+          transform: rotate(180deg);
+        }
+      }
+      //border-bottom: 1px solid #ccc;
+    }
+    .depth02 {
+      overflow: hidden;
+      background-color: #ddd;
+
+      //padding: 20px;
+      //처음부터 보이면 안된다.
+      height: 0;
+      padding: 0;
+      border-radius: 10px;
+      margin: 0 20px;
+      a {
+        display: block;
+        padding: 10px 0;
+      }
+    }
   }
 }

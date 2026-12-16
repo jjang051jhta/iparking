@@ -22,6 +22,13 @@ body {
   top: 29px;
   transform: rotate(-45deg);
 }
+.header.active .gnb {
+  left: 0;
+}
+.header .logo {
+  position: relative;
+  z-index: 2;
+}
 .header .logo a {
   display: flex;
   align-items: center;
@@ -36,6 +43,7 @@ body {
   width: 60px;
   background-color: #000;
   position: relative;
+  z-index: 2;
 }
 .header .btn-all span {
   display: block;
@@ -44,6 +52,7 @@ body {
   background-color: #fff;
   position: absolute;
   left: 18px;
+  transition: all 0.25s ease;
 }
 .header .btn-all span:nth-child(1) {
   top: 22px;
@@ -57,4 +66,33 @@ body {
 .header .gnb {
   position: absolute;
   left: 100%;
+  transition: all 0.25s ease;
+  background-color: #fff;
+  padding-top: 80px;
+  width: 100%;
+}
+.header .gnb .depth01 {
+  padding: 15px;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header .gnb .depth01 span {
+  transition: all 0.25s ease;
+}
+.header .gnb .depth01.active span {
+  transform: rotate(180deg);
+}
+.header .gnb .depth02 {
+  overflow: hidden;
+  background-color: #ddd;
+  height: 0;
+  padding: 0;
+  border-radius: 10px;
+  margin: 0 20px;
+}
+.header .gnb .depth02 a {
+  display: block;
+  padding: 10px 0;
 }
