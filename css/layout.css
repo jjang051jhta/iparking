@@ -88,9 +88,16 @@ body {
   overflow: hidden;
   background-color: #ddd;
   height: 0;
-  padding: 0;
   border-radius: 10px;
   margin: 0 20px;
+  padding: 0 20px;
+  transition: all 0.25s ease;
+}
+.header .gnb .depth02 li:first-child {
+  padding-top: 20px;
+}
+.header .gnb .depth02 li:last-child {
+  padding-bottom: 20px;
 }
 .header .gnb .depth02 a {
   display: block;
