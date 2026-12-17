@@ -95,6 +95,7 @@ body {
     background-color: #fff;
     padding-top: 80px;
     width: 100%;
+    height: 100vh;
     .depth01 {
       padding: 15px;
       font-weight: 700;
@@ -228,9 +229,10 @@ body {
   }
   .solution {
     overflow: hidden;
+    margin-top: 50px;
     .swiper-wrapper {
       // ease-in-out
-      transition-timing-function: linear !important;
+      //transition-timing-function: linear !important;
     }
     li {
       position: relative;

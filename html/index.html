@@ -260,13 +260,20 @@
         },
       });
       const solutionSlider = new Swiper(".solution", {
-        speed: 2000,
+        speed: 500,
         spaceBetween: 20,
         slidesPerView: "auto",
         loop: true,
-        autoplay: {
-          delay: 0,
-        },
+        centeredSlides: true,
+        // effect: "coverflow",
+        // coverflowEffect: {
+        //   rotate: 0,
+        //   depth: 200,
+        //   scale: 0.8,
+        // },
+        // autoplay: {
+        //   delay: 0,
+        // },
       });
     </script>
   </body>

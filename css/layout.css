@@ -90,6 +90,7 @@ body {
   background-color: #fff;
   padding-top: 80px;
   width: 100%;
+  height: 100vh;
 }
 .header .gnb .depth01 {
   padding: 15px;
@@ -215,9 +216,7 @@ body {
 }
 .section01 .solution {
   overflow: hidden;
-}
-.section01 .solution .swiper-wrapper {
-  transition-timing-function: linear !important;
+  margin-top: 50px;
 }
 .section01 .solution li {
   position: relative;
