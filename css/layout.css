@@ -197,22 +197,23 @@ body {
   font-size: 36px;
 }
 
-.section01 {
-  padding: 80px 0;
-}
-.section01 .title-box {
+.section .title-box {
   text-align: center;
 }
-.section01 .title-box h2 {
+.section .title-box h2 {
   font-size: 1.5rem;
   font-weight: 700;
 }
-.section01 .title-box h2 strong {
+.section .title-box h2 strong {
   color: #ff3429;
 }
-.section01 .title-box p {
+.section .title-box p {
   margin-top: 20px;
   font-size: 14px;
+}
+
+.section01 {
+  padding: 80px 0;
 }
 .section01 .solution {
   overflow: hidden;
@@ -238,4 +239,57 @@ body {
 }
 .section01 .solution li .img-box img {
   width: 100%;
+}
+
+.section02 {
+  padding: 80px 0;
+}
+.section02 .rental {
+  overflow: hidden;
+  margin-top: 50px;
+}
+.section02 .rental li {
+  position: relative;
+  width: 300px;
+  overflow: hidden;
+}
+.section02 .rental li .txt-box {
+  position: absolute;
+  top: 30px;
+  text-align: center;
+  width: 100%;
+  color: #fff;
+}
+.section02 .rental li .txt-box h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.section02 .rental li .img-box {
+  border-radius: 20px;
+  overflow: hidden;
+  transform: translateZ(0);
+}
+.section02 .rental li .img-box img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2/3;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+.section02 .rental li .btn-box {
+  position: absolute;
+  width: 100%;
+  bottom: 30px;
+  display: flex;
+  justify-content: center;
+}
+.section02 .rental li .btn-box .btn {
+  display: block;
+  padding: 15px 30px;
+  background-color: #000;
+  color: #fff;
+  border-radius: 10px;
 }
