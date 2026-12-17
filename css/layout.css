@@ -1,5 +1,11 @@
+html {
+  font-size: 16px;
+}
+
 body {
   font-family: "Pretendard", sans-serif;
+  background-color: #ccc;
+  min-height: 3000px;
 }
 
 .header {
@@ -9,6 +15,21 @@ body {
   justify-content: space-between;
   width: 100%;
   z-index: 99;
+}
+.header:before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 60px;
+  background-color: #fff;
+  position: absolute;
+  top: -80px;
+  left: 0;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.15);
+  transition: all 0.5s ease;
+}
+.header.on:before {
+  top: 0;
 }
 .header.active .btn-all span:nth-child(1) {
   top: 29px;
@@ -77,9 +98,25 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  position: relative;
+}
+.header .gnb .depth01:before {
+  content: "";
+  display: block;
+  position: absolute;
+  width: calc(100% - 30px);
+  height: 1px;
+  background-color: #ddd;
+  bottom: 0;
+  left: 15px;
+  opacity: 1;
+  transition: all 0.25s ease;
 }
 .header .gnb .depth01 span {
   transition: all 0.25s ease;
+}
+.header .gnb .depth01.active:before {
+  opacity: 0;
 }
 .header .gnb .depth01.active span {
   transform: rotate(180deg);
@@ -102,4 +139,35 @@ body {
 .header .gnb .depth02 a {
   display: block;
   padding: 10px 0;
+}
+
+.main-visual {
+  position: relative;
+}
+.main-visual .main-slogan {
+  position: absolute;
+  left: 50px;
+  top: 120px;
+  z-index: 2;
+  color: #fff;
+  font-size: 18px;
+}
+.main-visual .main-slogan .sub {
+  font-size: 1rem;
+}
+.main-visual .main-slogan .main {
+  font-weight: 700;
+  font-size: 2rem;
+}
+.main-visual .visual02 {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background-image: url("../images/main/main_visual_01.jpg");
+  background-size: cover;
+}
+.main-visual .visual03 {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background-image: url("../images/main/main_visual_02.jpg");
+  background-size: cover;
 }
