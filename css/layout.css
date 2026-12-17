@@ -4,7 +4,6 @@ html {
 
 body {
   font-family: "Pretendard", sans-serif;
-  background-color: #ccc;
   min-height: 3000px;
 }
 
@@ -195,4 +194,49 @@ body {
 }
 .main-visual .navigation span {
   font-size: 36px;
+}
+
+.section01 {
+  padding: 80px 0;
+}
+.section01 .title-box {
+  text-align: center;
+}
+.section01 .title-box h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.section01 .title-box h2 strong {
+  color: #ff3429;
+}
+.section01 .title-box p {
+  margin-top: 20px;
+  font-size: 14px;
+}
+.section01 .solution {
+  overflow: hidden;
+}
+.section01 .solution .swiper-wrapper {
+  transition-timing-function: linear !important;
+}
+.section01 .solution li {
+  position: relative;
+  width: 250px;
+  overflow: hidden;
+  border-radius: 20px;
+}
+.section01 .solution li .txt-box {
+  position: absolute;
+  top: 30px;
+  text-align: center;
+  width: 100%;
+  color: #fff;
+}
+.section01 .solution li .txt-box h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.section01 .solution li .img-box img {
+  width: 100%;
 }
